@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 136" width="100%" role="img" aria-label="Hey you are on Ankita Bandal's GitHub account">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1b2a"/>
+      <stop offset="50%" stop-color="#1b3a4b"/>
+      <stop offset="100%" stop-color="#1f4d4a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff7a1a"/>
+      <stop offset="50%" stop-color="#ffd54a"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect width="960" height="136" rx="18"/>
+    </clipPath>
+    <style>
+      @keyframes floatText {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+      @keyframes shimmer {
+        0%, 100% { opacity: 0.35; }
+        50% { opacity: 1; }
+      }
+      @keyframes waveShift {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-160px); }
+      }
+      .title {
+        font: 800 25px "Segoe UI", system-ui, -apple-system, sans-serif;
+        fill: #ffffff;
+        animation: floatText 3.4s ease-in-out infinite;
+      }
+      .sub {
+        font: 600 14px "Segoe UI", system-ui, -apple-system, sans-serif;
+        fill: #cfe8ef;
+      }
+      .wave { animation: waveShift 6s linear infinite; }
+      .dot1 { animation: shimmer 2.2s ease-in-out infinite; }
+      .dot2 { animation: shimmer 2.8s 0.7s ease-in-out infinite; }
+      .dot3 { animation: shimmer 2.5s 1.3s ease-in-out infinite; }
+    </style>
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <rect width="960" height="136" fill="url(#bg)"/>
+    <rect x="0" y="0" width="960" height="4" fill="url(#accent)"/>
+    <g class="wave" opacity="0.22">
+      <path d="M0 98 Q 80 76 160 98 T 320 98 T 480 98 T 640 98 T 800 98 T 960 98 T 1120 98 L 1120 136 L 0 136 Z" fill="#38bdf8"/>
+      <path d="M0 108 Q 80 124 160 108 T 320 108 T 480 108 T 640 108 T 800 108 T 960 108 T 1120 108 L 1120 136 L 0 136 Z" fill="#ff7a1a"/>
+    </g>
+    <circle class="dot1" cx="76" cy="36" r="4.5" fill="#ffd54a"/>
+    <circle class="dot2" cx="878" cy="34" r="5" fill="#38bdf8"/>
+    <circle class="dot3" cx="835" cy="92" r="3.5" fill="#ff7a1a"/>
+    <circle class="dot2" cx="122" cy="96" r="3.5" fill="#43d97b"/>
+    <text x="480" y="58" text-anchor="middle" class="title">👋 Hey! You are on Ankita Bandal's GitHub account</text>
+    <text x="480" y="90" text-anchor="middle" class="sub">Thanks for visiting — explore the live projects &amp; outputs above, and let's build something awesome! ✨</text>
+  </g>
+</svg>
