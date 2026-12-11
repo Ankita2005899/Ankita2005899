@@ -9,6 +9,15 @@
   <img src="https://komarev.com/ghpvc/?username=Ankita2005899&label=Profile%20views&color=ff7a1a&style=flat-square" alt="Profile views" />
 </p>
 
+<p align="center">
+  <a href="https://ankita2005899.github.io/">
+    <img src="https://img.shields.io/badge/✨_Launch_Interactive_GitHub_Dashboard-3s_Intro_+_Live_Projects-ff7a1a?style=for-the-badge" alt="Interactive GitHub Dashboard" />
+  </a>
+  <a href="https://ankita2005899.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/🌐_Live_Portfolio-ankita2005899.github.io%2Fportfolio-1f4d4a?style=for-the-badge" alt="Live Portfolio" />
+  </a>
+</p>
+
 ---
 
 ## 🚀 About Me
