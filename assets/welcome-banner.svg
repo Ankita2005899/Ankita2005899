@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 230" width="100%" role="img" aria-label="Welcome to Ankita Bandal's GitHub Dashboard">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1628"/>
+      <stop offset="50%" stop-color="#153243"/>
+      <stop offset="100%" stop-color="#1f4d4a"/>
+    </linearGradient>
+    <linearGradient id="goldCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff7a1a"/>
+      <stop offset="50%" stop-color="#ffd54a"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff7a1a"/>
+      <stop offset="100%" stop-color="#e8a317"/>
+    </linearGradient>
+    <clipPath id="panelClip">
+      <rect width="960" height="230" rx="20"/>
+    </clipPath>
+    <style>
+      @keyframes introLife {
+        0%, 82% { opacity: 1; transform: scale(1); }
+        100% { opacity: 0; transform: scale(0.97); visibility: hidden; }
+      }
+      @keyframes dashEnter {
+        0%, 82% { opacity: 0; transform: translateY(12px); }
+        100% { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes barFill {
+        0% { width: 12px; }
+        100% { width: 420px; }
+      }
+      @keyframes ringSpin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes floatGlow {
+        0%, 100% { opacity: 0.4; transform: translateY(0px); }
+        50% { opacity: 0.95; transform: translateY(-5px); }
+      }
+      @keyframes waveGlide {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-160px); }
+      }
+      .intro-layer { animation: introLife 3.2s ease-in-out forwards; transform-origin: 480px 115px; }
+      .dash-layer { animation: dashEnter 3.2s ease-out forwards; }
+      .prog-fill { animation: barFill 2.8s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+      .spin-ring { animation: ringSpin 7s linear infinite; transform-origin: 120px 115px; }
+      .spin-ring-intro { animation: ringSpin 3s linear infinite; transform-origin: 480px 68px; }
+      .spark { animation: floatGlow 2.4s ease-in-out infinite; }
+      .spark2 { animation: floatGlow 2.9s 0.8s ease-in-out infinite; }
+      .wave-top { animation: waveGlide 7s linear infinite; }
+      .h-main { font: 800 28px "Segoe UI", system-ui, -apple-system, sans-serif; fill: #ffffff; }
+      .h-sub { font: 600 15px "Segoe UI", system-ui, -apple-system, sans-serif; fill: #d4e8ee; }
+      .h-tag { font: 700 12.5px "Segoe UI", system-ui, -apple-system, sans-serif; fill: #ffd54a; letter-spacing: 0.8px; }
+      .pill-txt { font: 700 13px "Segoe UI", system-ui, -apple-system, sans-serif; fill: #f1f7fa; }
+      .mono { font: 800 32px "Segoe UI", system-ui, -apple-system, sans-serif; fill: #14212b; }
+      .mono-sm { font: 800 22px "Segoe UI", system-ui, -apple-system, sans-serif; fill: #14212b; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#panelClip)">
+    <rect width="960" height="230" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="960" height="4.5" fill="url(#goldCyan)"/>
+    <rect x="0" y="225.5" width="960" height="4.5" fill="url(#goldCyan)"/>
+
+    <!-- Ambient background wave -->
+    <g class="wave-top" opacity="0.16">
+      <path d="M0 190 Q 80 165 160 190 T 320 190 T 480 190 T 640 190 T 800 190 T 960 190 T 1120 190 L 1120 230 L 0 230 Z" fill="#38bdf8"/>
+    </g>
+
+    <!-- Decorative sparkles -->
+    <circle class="spark" cx="62" cy="40" r="4" fill="#ffd54a"/>
+    <circle class="spark2" cx="898" cy="44" r="4.5" fill="#38bdf8"/>
+    <circle class="spark" cx="848" cy="186" r="3.5" fill="#ff7a1a"/>
+    <circle class="spark2" cx="110" cy="188" r="3.5" fill="#43d97b"/>
+
+    <!-- LAYER 1: 0s -> 3s Welcome Entry Screen -->
+    <g class="intro-layer">
+      <circle class="spin-ring-intro" cx="480" cy="68" r="38" fill="none" stroke="url(#goldCyan)" stroke-width="3" stroke-dasharray="14 8"/>
+      <circle cx="480" cy="68" r="30" fill="url(#avatarGrad)"/>
+      <text x="480" y="76" text-anchor="middle" class="mono-sm">AB</text>
+
+      <text x="480" y="132" text-anchor="middle" class="h-main">Welcome to Ankita Bandal's Dashboard Screen of GitHub</text>
+      <text x="480" y="159" text-anchor="middle" class="h-sub">Full-Stack Web &amp; AI/ML Developer · Opening Profile Dashboard…</text>
+
+      <rect x="270" y="178" width="420" height="10" rx="5" fill="#102536" stroke="#2c5364" stroke-width="1"/>
+      <rect class="prog-fill" x="270" y="178" width="12" height="10" rx="5" fill="url(#goldCyan)"/>
+    </g>
+
+    <!-- LAYER 2: 3s+ Live GitHub Profile Dashboard Card -->
+    <g class="dash-layer">
+      <circle class="spin-ring" cx="120" cy="115" r="64" fill="none" stroke="url(#goldCyan)" stroke-width="3" stroke-dasharray="18 10"/>
+      <circle cx="120" cy="115" r="54" fill="url(#avatarGrad)"/>
+      <text x="120" y="127" text-anchor="middle" class="mono">AB</text>
+      <circle cx="159" cy="153" r="10" fill="#43d97b" stroke="#0b1628" stroke-width="3"/>
+
+      <text x="216" y="56" class="h-tag">ANKITA BANDAL · GITHUB PROFILE DASHBOARD</text>
+      <text x="216" y="96" class="h-main">Hi 👋, I'm Ankita Bandal</text>
+      <text x="216" y="126" class="h-sub">T.Y. B.Tech AI &amp; Data Science · Zeal Institutes, Pune · Building AI EdTech &amp; Full-Stack Apps</text>
+
+      <g transform="translate(216, 150)">
+        <rect x="0" y="0" width="174" height="36" rx="18" fill="#132c3e" stroke="#38bdf8" stroke-width="1.2"/>
+        <text x="87" y="23" text-anchor="middle" class="pill-txt">🎓 ClassMitra AI Suite</text>
+
+        <rect x="188" y="0" width="182" height="36" rx="18" fill="#132c3e" stroke="#ffd54a" stroke-width="1.2"/>
+        <text x="279" y="23" text-anchor="middle" class="pill-txt">⚡ FastAPI · Flask · SQL</text>
+
+        <rect x="384" y="0" width="166" height="36" rx="18" fill="#132c3e" stroke="#43d97b" stroke-width="1.2"/>
+        <text x="467" y="23" text-anchor="middle" class="pill-txt">🤖 ML &amp; WhisperFlow</text>
+
+        <rect x="564" y="0" width="142" height="36" rx="18" fill="#132c3e" stroke="#ff7a1a" stroke-width="1.2"/>
+        <text x="635" y="23" text-anchor="middle" class="pill-txt">🚀 11+ Projects</text>
+      </g>
+    </g>
+  </g>
+</svg>

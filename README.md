@@ -1,12 +1,18 @@
-<h1 align="center">Hi 👋, I'm Ankita Bandal</h1>
-<h3 align="center">Full-Stack &amp; AI/ML Developer · T.Y. B.Tech AI &amp; Data Science · India</h3>
+<p align="center">
+  <img src="assets/welcome-banner.svg" alt="Welcome to Ankita Bandal's Dashboard Screen of GitHub" width="100%" />
+</p>
+
+<h3 align="center">Full-Stack &amp; AI/ML Developer · T.Y. B.Tech AI &amp; Data Science · Pune, India</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&width=580&lines=FastAPI+%2B+Flask+%2B+MySQL+Developer;Building+AI+Classroom+%26+Web+Platforms;Machine+Learning+%26+Data+Science" alt="Typing SVG" />
+  <a href="https://ankita2005899.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/🌐_Live_Portfolio-ankita2005899.github.io%2Fportfolio-ff7a1a?style=for-the-badge" alt="Live Portfolio" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Ankita2005899&label=Profile%20views&color=1f4d4a&style=for-the-badge" alt="Profile views" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Ankita2005899&label=Profile%20views&color=ff7a1a&style=flat-square" alt="Profile views" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&width=580&lines=FastAPI+%2B+Flask+%2B+MySQL+Developer;Building+AI+Classroom+%26+Web+Platforms;Machine+Learning+%26+Data+Science" alt="Typing SVG" />
 </p>
 
 ---
